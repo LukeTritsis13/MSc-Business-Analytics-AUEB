@@ -6,8 +6,6 @@
 - **Programme:** MSc in Business Analytics
 - **University:** Athens University of Economics and Business
 - **Academic Year:** 2026–2027
-- **Assignment:** 1
-- **Project Type:** Group Assignment
 
 ## Project Overview
 
