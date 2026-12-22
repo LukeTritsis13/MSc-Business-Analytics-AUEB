@@ -17,11 +17,13 @@ techniques to business problems and data-driven decision-making.
 The repository is organized by course and will be updated
 throughout the programme.
 
-## Project Portfolio
+## Projects
 
-| Course | Project | Tools & Technologies |
+| Project | Course | Technologies |
 |---|---|---|
-| Fundamentals in Data Management | [E-Commerce Database Design and Implementation](./Fundamentals-in-Data-Management/Assignment-01-Ecommerce-Database/) | SQL Server, SSMS, Python |
+| [E-Commerce Database Design and Implementation](./Ecommerce-Database-Design/Ecommerce_Database_Design.pdf) | Fundamentals in Data Management | SQL Server, Python |
+
+
 
 ## Areas of Study
 
