@@ -76,7 +76,7 @@ business requirements:
 
 ## Project Report
 
-[View the full project report](./Ecommerce_Portfolio.pdf)
+[View the full project report](./Ecommerce_Database_Design.pdf)
 
 ## Contributors
 
